@@ -3,4 +3,4 @@
 * [CounterClockwise](http://doc.ccw-ide.org/documentation.html#install-as-standalone-product) for Eclipse
 
 ### Lib 
-*[Clojars](https://clojars.org/) repo
+* [Clojars](https://clojars.org/) repo
